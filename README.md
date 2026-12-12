@@ -15,7 +15,8 @@ No hay paso de compilación: se edita el HTML o el CSS y se publica tal cual.
 
 1. Textos: buscar "Navidad" y "31 de diciembre" en `index.html` y reemplazarlos.
 2. Colores: cambiar las variables de `:root` en `assets/styles.css`.
-3. Mensaje de WhatsApp: está en el parámetro `text=` de los enlaces `wa.me` (codificado para URL).
+3. Adornos navideños (bolas, acebo, regalo, árbol): están dibujados como SVG al inicio de `index.html` (`x-bauble`, `x-holly`, `x-gift`, `x-tree`) y las luces y la nieve en `styles.css` (`.lights`, `.snow`). Para otra campaña se pueden quitar del HTML sin afectar el resto.
+4. Mensaje de WhatsApp: está en el parámetro `text=` de los enlaces `wa.me` (codificado para URL).
 
 ## Publicación estática
 
