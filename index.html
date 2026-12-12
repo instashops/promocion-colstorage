@@ -4,25 +4,339 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Promoción de Navidad Colstorage | Primer mes gratis en Bogotá</title>
-    <meta name="description" content="Esta Navidad, recupera espacio en casa o en tu negocio con mini bodegas seguras de 1 a 40 m³ en Bogotá. Primer mes gratis para nuevos contratos." />
+    <meta name="description" content="Esta Navidad, recupera espacio en casa o en tu negocio con mini bodegas seguras de 1 a 40 m³ en Bogotá. Primer mes gratis para nuevos contratos hasta el 31 de diciembre." />
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#0b2118" />
+
+    <!-- Dirección pública de la página. Si se publica en otro dominio, cambiar estas dos URLs. -->
+    <meta property="og:url" content="https://instashops.github.io/promocion-colstorage/" />
+    <meta property="og:image" content="https://instashops.github.io/promocion-colstorage/assets/bodegas-pasillo.jpg" />
+    <meta property="og:image:width" content="1024" />
+    <meta property="og:image:height" content="1024" />
+    <meta property="og:image:alt" content="Pasillo de mini bodegas Colstorage con puertas metálicas" />
     <meta property="og:title" content="Promoción de Navidad Colstorage | Primer mes gratis en Bogotá" />
     <meta property="og:description" content="Celebra con más espacio esta Navidad: mini bodegas seguras de 1 a 40 m³ y primer mes gratis para nuevos contratos. Escríbenos por WhatsApp." />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_CO" />
-    <meta property="og:image" content="./assets/bodegas-pasillo.jpg" />
+    <meta property="og:site_name" content="Colstorage" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Promoción de Navidad Colstorage | Primer mes gratis en Bogotá" />
     <meta name="twitter:description" content="Celebra con más espacio esta Navidad. Primer mes gratis en mini bodegas para nuevos contratos." />
+
     <link rel="icon" href="./favicon.ico?v=2" sizes="any" />
     <link rel="icon" type="image/png" href="./assets/favicon.png?v=2" />
     <link rel="apple-touch-icon" href="./assets/favicon.png?v=2" />
-    <script type="module" crossorigin src="./assets/index-navidad.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CfcJI2gD.css">
-    <link rel="stylesheet" href="./assets/navidad.css">
+    <link rel="preload" as="image" href="./assets/bodegas-pasillo.jpg" />
+    <link rel="stylesheet" href="./assets/styles.css" />
+    <script src="./assets/main.js" defer></script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SelfStorage",
+        "name": "Colstorage",
+        "description": "Mini bodegas independientes de 1 a 40 m³ en Bogotá.",
+        "telephone": "+57 318 282 6640",
+        "url": "https://instashops.github.io/promocion-colstorage/",
+        "image": "https://instashops.github.io/promocion-colstorage/assets/bodegas-pasillo.jpg",
+        "areaServed": "Bogotá",
+        "department": [
+          {
+            "@type": "SelfStorage",
+            "name": "Colstorage Héroes",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Calle 77 # 20B-19",
+              "addressLocality": "Bogotá",
+              "addressCountry": "CO"
+            }
+          },
+          {
+            "@type": "SelfStorage",
+            "name": "Colstorage Pasadena",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Carrera 46 # 104C-10",
+              "addressLocality": "Bogotá",
+              "addressCountry": "CO"
+            }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <!-- Iconos reutilizables (Lucide, licencia ISC) -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <defs>
+        <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.860 9.860 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.050 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 0 0-3.480-8.413Z"/></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.950a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+        <symbol id="i-key" viewBox="0 0 24 24"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></symbol>
+        <symbol id="i-boxes" viewBox="0 0 24 24"><path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z"/><path d="m7 16.5-4.74-2.85"/><path d="m7 16.5 5-3"/><path d="M7 16.5v5.17"/><path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.060 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z"/><path d="m17 16.5-5-3"/><path d="m17 16.5 4.74-2.85"/><path d="M17 16.5v5.17"/><path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z"/><path d="M12 8 7.26 5.15"/><path d="m12 8 4.74-2.85"/><path d="M12 13.5V8"/></symbol>
+        <symbol id="i-house" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+        <symbol id="i-store" viewBox="0 0 24 24"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/></symbol>
+        <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+        <symbol id="i-building" viewBox="0 0 24 24"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></symbol>
+        <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="4" rx="1"/><path d="M12 7v14"/><path d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"/><path d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5"/></symbol>
+      </defs>
+    </svg>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#contenido" aria-label="Colstorage, ir al inicio">
+          <img src="./assets/logo-colstorage.png" alt="Colstorage" width="247" height="41" />
+        </a>
+        <a class="btn btn-sm btn-red header-cta" href="https://wa.me/573182826640?text=Hola%20Colstorage%2C%20quiero%20aprovechar%20la%20promoci%C3%B3n%20navide%C3%B1a%20del%20primer%20mes%20gratis%20en%20una%20mini%20bodega%20en%20Bogot%C3%A1.%20%C2%BFMe%20pueden%20contar%20qu%C3%A9%20tama%C3%B1os%20y%20sedes%20tienen%20disponibles%20y%20cu%C3%A1les%20son%20las%20condiciones%3F" target="_blank" rel="noopener noreferrer">
+          <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+          Quiero mi primer mes gratis
+        </a>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <!-- Portada -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-decor" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div>
+            <p class="pill rise">
+              <span class="dot" aria-hidden="true"></span> Especial Navidad · Bogotá
+            </p>
+            <h1 id="hero-title" class="display hero-title rise" style="animation-delay:80ms">
+              Esta Navidad,
+              <span class="highlight">más espacio.</span>
+            </h1>
+            <p class="lead rise" style="animation-delay:160ms">
+              Guarda lo que sobra en casa o en tu negocio en una mini bodega segura e independiente de
+              <strong>1 a 40 m³</strong>, con tu propio candado.
+            </p>
+            <div class="hero-actions rise" style="animation-delay:240ms">
+              <a class="btn btn-red" href="https://wa.me/573182826640?text=Hola%20Colstorage%2C%20quiero%20aprovechar%20la%20promoci%C3%B3n%20navide%C3%B1a%20del%20primer%20mes%20gratis%20en%20una%20mini%20bodega%20en%20Bogot%C3%A1.%20%C2%BFMe%20pueden%20contar%20qu%C3%A9%20tama%C3%B1os%20y%20sedes%20tienen%20disponibles%20y%20cu%C3%A1les%20son%20las%20condiciones%3F" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+                <span>Quiero mi primer mes gratis</span>
+                <svg class="icon icon-sm arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
+              </a>
+              <span class="muted small">Respuesta directa por WhatsApp</span>
+            </div>
+            <p class="deadline rise" style="animation-delay:300ms">
+              <svg class="icon icon-sm" aria-hidden="true"><use href="#i-gift" /></svg>
+              <span>Válida para contratos nuevos <strong>hasta el 31 de diciembre de 2026</strong>.</span>
+            </p>
+            <p class="fine rise" style="animation-delay:340ms">
+              Sujeta a disponibilidad y condiciones. Te las confirmamos al escribirnos.
+            </p>
+          </div>
+
+          <div class="hero-media">
+            <div class="hero-photo">
+              <img src="./assets/bodegas-pasillo.jpg" alt="Pasillo de mini bodegas con puertas metálicas" width="1024" height="1024" fetchpriority="high" />
+            </div>
+            <div class="size-badge">
+              <p class="display size-badge-num">1<span>–</span>40<small>m³</small></p>
+              <p class="size-badge-label">Del clóset a la bodega del negocio</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Datos clave -->
+      <section class="facts stripes" aria-label="Lo esencial">
+        <ul class="container facts-grid">
+          <li>
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-pin" /></svg>
+            <div><p class="display fact-k">2 sedes</p><p class="fact-v">Héroes y Pasadena</p></div>
+          </li>
+          <li>
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-shield" /></svg>
+            <div><p class="display fact-k">24/7</p><p class="fact-v">seguridad</p></div>
+          </li>
+          <li>
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-key" /></svg>
+            <div><p class="display fact-k">Tu candado</p><p class="fact-v">solo tú abres</p></div>
+          </li>
+          <li>
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-boxes" /></svg>
+            <div><p class="display fact-k">1 a 40 m³</p><p class="fact-v">bodegas independientes</p></div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Para quién -->
+      <section class="section container" aria-labelledby="espacio">
+        <h2 id="espacio" class="display h2 reveal narrow">
+          Empieza el año sin cajas en el camino. <span class="accent-red">Recupera tu espacio.</span>
+        </h2>
+        <div class="cards">
+          <article class="card reveal">
+            <svg class="icon icon-xl" aria-hidden="true"><use href="#i-house" /></svg>
+            <h3>Para tu hogar</h3>
+            <p>Apartamentos que se quedaron pequeños, trasteos, remodelaciones, herencias familiares o simplemente el deseo de caminar por la casa sin esquivar cajas. También la decoración navideña, el resto del año.</p>
+          </article>
+          <article class="card card-offset reveal" style="transition-delay:120ms">
+            <svg class="icon icon-xl" aria-hidden="true"><use href="#i-store" /></svg>
+            <h3>Para tu negocio</h3>
+            <p>Inventario de temporada, archivo, exhibidores o equipos fuera del local o de la oficina. Más espacio para atender, sin asumir el costo de una bodega grande.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Tamaños -->
+      <section class="section band" aria-labelledby="tamanos">
+        <div class="container">
+          <div class="split reveal">
+            <h2 id="tamanos" class="display h2">Pagas por el espacio que necesitas.</h2>
+            <p class="muted">Desde 1 m³ hasta 40 m³. Si no sabes cuánto necesitas, cuéntanos qué vas a guardar y te ayudamos a calcularlo.</p>
+          </div>
+          <ol class="sizes">
+            <li class="reveal">
+              <p class="display size-num">1–3<span>m³</span></p>
+              <h3>Lo que sobra en casa</h3>
+              <p class="muted">Cajas de temporada, maletas, la bicicleta, el árbol de Navidad, los recuerdos que no quieres botar.</p>
+            </li>
+            <li class="reveal" style="transition-delay:90ms">
+              <p class="display size-num">4–12<span>m³</span></p>
+              <h3>Una habitación entera</h3>
+              <p class="muted">Muebles durante una remodelación, una mudanza por etapas o un trasteo en pausa.</p>
+            </li>
+            <li class="reveal" style="transition-delay:180ms">
+              <p class="display size-num">13–40<span>m³</span></p>
+              <h3>Tu inventario, cerca</h3>
+              <p class="muted">Mercancía, archivo, equipos y material para negocios que necesitan crecer sin pagar un local.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Seguridad -->
+      <section class="section container two-col" aria-labelledby="seguridad">
+        <div class="media reveal">
+          <img src="./assets/candado.jpg" alt="Mano cerrando un candado en la puerta de una bodega" width="1024" height="1024" loading="lazy" class="ratio-4-3" />
+        </div>
+        <div class="reveal" style="transition-delay:100ms">
+          <h2 id="seguridad" class="display h2">Tus cosas, bajo tu llave.</h2>
+          <ul class="features">
+            <li>
+              <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-lock" /></svg></span>
+              <div><h3>Bodega independiente</h3><p class="muted">Un espacio solo para ti. Nada se comparte ni se mezcla.</p></div>
+            </li>
+            <li>
+              <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-key" /></svg></span>
+              <div><h3>Tu propio candado</h3><p class="muted">Tú cierras y tú abres. La llave se queda contigo.</p></div>
+            </li>
+            <li>
+              <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield" /></svg></span>
+              <div><h3>Seguridad 24/7</h3><p class="muted">Las instalaciones cuentan con seguridad las 24 horas, todos los días.</p></div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Pasos -->
+      <section class="section steps-section stripes" aria-labelledby="pasos">
+        <div class="container">
+          <h2 id="pasos" class="display h2 reveal narrow">Tres pasos y recuperas tu espacio.</h2>
+          <ol class="steps">
+            <li class="reveal">
+              <p class="display step-num">01</p>
+              <h3>Escríbenos por WhatsApp</h3>
+              <p>Cuéntanos qué quieres guardar. Te orientamos sobre el tamaño adecuado.</p>
+            </li>
+            <li class="reveal" style="transition-delay:110ms">
+              <p class="display step-num">02</p>
+              <h3>Elige sede y bodega</h3>
+              <p>Revisamos disponibilidad en nuestras sedes de Héroes y Pasadena y las condiciones de la promoción.</p>
+            </li>
+            <li class="reveal" style="transition-delay:220ms">
+              <p class="display step-num">03</p>
+              <h3>Pon tu candado</h3>
+              <p>Tu bodega es independiente y la cierras tú. Solo tú tienes la llave.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Sedes -->
+      <section class="section container two-col two-col-text-first" aria-labelledby="bogota">
+        <div class="reveal">
+          <svg class="icon icon-xl accent-red" aria-hidden="true"><use href="#i-building" /></svg>
+          <h2 id="bogota" class="display h2 mt-sm">Somos de Bogotá. Dos sedes para estar cerca.</h2>
+          <p class="lead">Escríbenos y te indicamos cuál de nuestras sedes te queda mejor y qué bodegas hay disponibles hoy.</p>
+          <ul class="locations">
+            <li>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Calle+77+%2320B-19+Bogot%C3%A1" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true"><use href="#i-pin" /></svg>
+                <span><strong>Sede Héroes</strong><br />Calle 77 # 20B-19, Bogotá</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Carrera+46+%23104C-10+Bogot%C3%A1" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true"><use href="#i-pin" /></svg>
+                <span><strong>Sede Pasadena</strong><br />Carrera 46 # 104C-10, Bogotá</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="media reveal" style="transition-delay:100ms">
+          <img src="./assets/mudanza.jpg" alt="Pareja llevando cajas a una mini bodega" width="1024" height="1024" loading="lazy" class="ratio-5-4" />
+        </div>
+      </section>
+
+      <!-- Llamado final -->
+      <section class="final" aria-labelledby="cta-final">
+        <div class="container">
+          <div class="final-box reveal">
+            <div class="final-stripes stripes" aria-hidden="true"></div>
+            <div class="final-grid">
+              <div>
+                <p class="eyebrow">Especial Navidad · Hasta el 31 de diciembre</p>
+                <h2 id="cta-final" class="display final-title">Celebra con más espacio. Primer mes gratis.</h2>
+              </div>
+              <div>
+                <a class="btn btn-light btn-block" href="https://wa.me/573182826640?text=Hola%20Colstorage%2C%20quiero%20aprovechar%20la%20promoci%C3%B3n%20navide%C3%B1a%20del%20primer%20mes%20gratis%20en%20una%20mini%20bodega%20en%20Bogot%C3%A1.%20%C2%BFMe%20pueden%20contar%20qu%C3%A9%20tama%C3%B1os%20y%20sedes%20tienen%20disponibles%20y%20cu%C3%A1les%20son%20las%20condiciones%3F" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+                  <span>Quiero mi primer mes gratis</span>
+                  <svg class="icon icon-sm arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
+                </a>
+                <p class="final-fine">Para contratos nuevos. Sujeto a disponibilidad y condiciones. Te las explicamos por WhatsApp antes de firmar.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <span class="logo logo-sm"><img src="./assets/logo-colstorage.png" alt="Colstorage" width="247" height="41" loading="lazy" /></span>
+          <p class="muted small mt-sm">Mini bodegas de 1 a 40 m³ · Bogotá, Colombia</p>
+        </div>
+        <div>
+          <p class="eyebrow-red">Sede Héroes</p>
+          <a class="footer-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+77+%2320B-19+Bogot%C3%A1" target="_blank" rel="noopener noreferrer">Calle 77 # 20B-19, Bogotá</a>
+        </div>
+        <div>
+          <p class="eyebrow-red">Sede Pasadena</p>
+          <a class="footer-link" href="https://www.google.com/maps/search/?api=1&amp;query=Carrera+46+%23104C-10+Bogot%C3%A1" target="_blank" rel="noopener noreferrer">Carrera 46 # 104C-10, Bogotá</a>
+        </div>
+        <div>
+          <p class="eyebrow-red">Contacto</p>
+          <a class="footer-link strong" href="https://wa.me/573182826640?text=Hola%20Colstorage%2C%20quiero%20aprovechar%20la%20promoci%C3%B3n%20navide%C3%B1a%20del%20primer%20mes%20gratis%20en%20una%20mini%20bodega%20en%20Bogot%C3%A1.%20%C2%BFMe%20pueden%20contar%20qu%C3%A9%20tama%C3%B1os%20y%20sedes%20tienen%20disponibles%20y%20cu%C3%A1les%20son%20las%20condiciones%3F" target="_blank" rel="noopener noreferrer">WhatsApp +57 318 282 6640</a>
+        </div>
+      </div>
+      <p class="container copyright">© <span id="year">2026</span> Colstorage. Promoción válida para contratos nuevos hasta el 31 de diciembre de 2026, sujeta a disponibilidad y condiciones.</p>
+    </footer>
+
+    <div class="mobile-cta">
+      <a class="btn btn-red btn-block" href="https://wa.me/573182826640?text=Hola%20Colstorage%2C%20quiero%20aprovechar%20la%20promoci%C3%B3n%20navide%C3%B1a%20del%20primer%20mes%20gratis%20en%20una%20mini%20bodega%20en%20Bogot%C3%A1.%20%C2%BFMe%20pueden%20contar%20qu%C3%A9%20tama%C3%B1os%20y%20sedes%20tienen%20disponibles%20y%20cu%C3%A1les%20son%20las%20condiciones%3F" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+        <span>Quiero mi primer mes gratis</span>
+        <svg class="icon icon-sm arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
+      </a>
+    </div>
   </body>
 </html>
