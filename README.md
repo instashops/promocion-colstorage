@@ -2,13 +2,26 @@
 
 Landing en español para mini bodegas en Bogotá. Oferta: **primer mes gratis** para nuevos contratos, sujeta a disponibilidad y condiciones.
 
+## Archivos
+
+- `index.html`: todo el contenido y los textos de la página.
+- `assets/styles.css`: diseño y colores. Los colores de la campaña están al inicio, en `:root`.
+- `assets/main.js`: solo la animación al hacer scroll. Sin JavaScript la página se ve completa.
+- `assets/`: imágenes, logo y favicon.
+
+No hay paso de compilación: se edita el HTML o el CSS y se publica tal cual.
+
+## Cambiar de campaña
+
+1. Textos: buscar "Navidad" y "31 de diciembre" en `index.html` y reemplazarlos.
+2. Colores: cambiar las variables de `:root` en `assets/styles.css`.
+3. Mensaje de WhatsApp: está en el parámetro `text=` de los enlaces `wa.me` (codificado para URL).
+
 ## Publicación estática
 
 `index.html` y la carpeta `assets/` son la versión de producción, lista para un alojamiento estático. Mantener ambos juntos.
 
-- Todas las imágenes, el logo original, el favicon, CSS y JavaScript se sirven desde este repositorio.
-- Los botones abren WhatsApp con un mensaje prellenado sobre el primer mes gratis.
-- La página no enlaza al sitio corporativo ni carga recursos desde él.
+- La vista previa al compartir en WhatsApp y redes usa la dirección completa definida en `og:url` y `og:image` de `index.html`. Hoy apunta a `https://instashops.github.io/promocion-colstorage/`; si la página se publica en otro dominio, hay que cambiar esas URLs (y la del bloque `application/ld+json`).
 - No requiere servidor de API, base de datos ni claves.
 - Las imágenes ilustrativas de bodegas, mudanza y candado fueron generadas; no son fotografías de las sedes.
 
