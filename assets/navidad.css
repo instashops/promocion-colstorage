@@ -1,0 +1,88 @@
+.halloween-page {
+  --background: 155 38% 7%;
+  --foreground: 42 35% 95%;
+  --border: 150 20% 26%;
+  --card: 153 30% 11%;
+  --card-foreground: 42 35% 95%;
+  --primary: 4 72% 48%;
+  --primary-foreground: 42 35% 96%;
+  --secondary: 153 36% 10%;
+  --secondary-foreground: 42 35% 95%;
+  --muted: 153 26% 15%;
+  --muted-foreground: 145 12% 76%;
+  --accent: 43 90% 62%;
+  --accent-foreground: 155 38% 7%;
+  --ring: 43 90% 62%;
+}
+
+.halloween-logo {
+  background: #fffdf6;
+}
+
+.halloween-hero {
+  background:
+    radial-gradient(at 82% 18%, #d7a83d1a, transparent 38%),
+    radial-gradient(at 8% 78%, #11764b35, transparent 48%);
+}
+
+.halloween-decor > * {
+  display: none;
+}
+
+.halloween-decor::before {
+  position: absolute;
+  top: 28px;
+  right: 7%;
+  color: #e8c66c;
+  content: "✦  ❄  ✦";
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  letter-spacing: 0.3em;
+  opacity: 0.55;
+}
+
+.halloween-decor::after {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #c82c24, #e8c66c, #16804f, #c82c24);
+  content: "";
+  opacity: 0.85;
+}
+
+.halloween-photo {
+  border-color: #e8c66c55;
+  box-shadow: 0 0 65px #0e8a4c20;
+}
+
+.halloween-photo img {
+  filter: brightness(0.88) saturate(0.9);
+}
+
+.halloween-pumpkin {
+  display: none;
+}
+
+.halloween-photo::after {
+  background: linear-gradient(#e8c66c12, transparent 50%, #071b1380);
+}
+
+.halloween-page .bg-primary:hover {
+  background-color: hsl(4 72% 57%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .halloween-decor::before {
+    animation: christmas-glow 4s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes christmas-glow {
+  from {
+    opacity: 0.35;
+  }
+  to {
+    opacity: 0.75;
+  }
+}
